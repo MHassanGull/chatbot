@@ -1,0 +1,10 @@
+langchain==0.3.27
+langchain-core==0.3.72
+langchain-community==0.0.27
+langchain-experimental==0.3.4
+langchain-pinecone==0.2.11
+langchain-huggingface==0.3.1
+langchain-google-genai==2.1.9
+pinecone==7.3.0
+chromadb==1.0.15
+python-dotenv>=1.0.0
